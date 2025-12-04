@@ -1,26 +1,36 @@
-import { Button } from "@/components/ui/button"
 import { useState } from "react"
+import Login from "@/components/Login"
+import Survey from "@/components/Survey"
+import CreateSurvey from "@/components/CreateSurvey"
 
-
- 
 function App() {
-  const [count, setCount] = useState(0);
+  const [isLoggedIn, setIsLoggedIn] = useState(false)
+  // Basit bir route yönetimi: 'survey' | 'create-survey'
+  const [currentPage, setCurrentPage] = useState('survey')
 
-
-  const buttonHandler = () => {
-    setCount(count + 1);
+  const handleLogin = () => {
+    setIsLoggedIn(true)
   }
 
+  const navigateToCreate = () => {
+    setCurrentPage('create-survey')
+  }
+
+  if (!isLoggedIn) {
+    return <Login onLogin={handleLogin} />
+  }
 
   return (
-    <div className="flex min-h-svh flex-col items-center justify-center">
-      <Button
-        onClick={buttonHandler}
-        
-      >
-        Click me {count}
-      </Button>
-    </div>
+    <>
+      {currentPage === 'survey' && (
+         /* Survey componentine navigasyon için geçici bir prop veya yöntem ekleyebiliriz, 
+            ama şimdilik CreateSurvey'i göstermek için manual değişim veya butona ihtiyacımız var.
+            Survey componentine 'onCreateNew' prop'u ekleyip bağlayalım.
+         */
+         <Survey onCreateNew={navigateToCreate} />
+      )}
+      {currentPage === 'create-survey' && <CreateSurvey />}
+    </>
   )
 }
  

@@ -1,0 +1,221 @@
+.create-survey-container {
+  min-height: 100vh;
+  background-color: #ffffff;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+.cs-header-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 1.5rem;
+  background-color: #2F363D;
+  color: white;
+}
+
+.user-icon-circle {
+  width: 32px;
+  height: 32px;
+  background-color: #bdc3c7;
+  border-radius: 50%;
+}
+
+.cs-content {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.cs-top-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end; /* Hizalama alt çizgiye göre */
+  margin-bottom: 2.5rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.cs-title {
+  font-size: 1.5rem;
+  font-weight: 500;
+  color: #000;
+  margin: 0;
+}
+
+.cs-actions {
+  display: flex;
+  align-items: flex-end;
+  gap: 0.75rem;
+}
+
+/* Date Picker Style */
+.date-picker-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-right: 0.5rem;
+}
+
+.date-label {
+  font-size: 0.75rem;
+  margin-bottom: 0.25rem;
+  color: #000;
+}
+
+.date-input-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid #000;
+  border-radius: 6px;
+  padding: 0.4rem 0.6rem;
+  width: 130px;
+  background-color: white;
+  cursor: pointer;
+}
+
+.date-value {
+  font-size: 0.9rem;
+}
+
+/* Top Buttons */
+.cs-action-btn {
+  background-color: #ffffff;
+  border: 1px solid #000000;
+  color: #000000;
+  border-radius: 6px;
+  padding: 0.4rem 1rem;
+  height: auto;
+  font-family: inherit;
+  font-size: 0.9rem;
+}
+
+.cs-action-btn:hover {
+  background-color: #f0f0f0;
+}
+
+.new-btn {
+  min-width: 80px;
+}
+
+/* Question Card */
+.question-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.question-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid #000;
+  border-radius: 12px; /* Daha yuvarlak köşeler */
+  padding: 1rem 1.5rem;
+  background-color: #fff;
+  box-shadow: 0 2px 0 rgba(0,0,0,0.05); /* Hafif gölge */
+}
+
+.q-left {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex: 1;
+}
+
+.q-number {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #000;
+  border-radius: 4px;
+  background-color: #e0e0e0; /* Hafif gri */
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+.q-text {
+  margin: 0;
+  font-size: 1rem;
+  color: #000;
+}
+
+.q-middle {
+  flex: 0 0 150px;
+  display: flex;
+  justify-content: center;
+}
+
+.q-type-tag {
+  padding: 0.3rem 1.5rem;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  border: 1px solid rgba(0,0,0,0.2);
+  box-shadow: 1px 1px 0 rgba(0,0,0,0.1);
+}
+
+.tag-likert {
+  background-color: #ffc107; /* Görseldeki sarı tonuna yakın */
+}
+
+.tag-free {
+  background-color: #17a2b8; /* Görseldeki mavi tonuna yakın */
+  color: white;
+}
+
+.q-right {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.q-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.q-action-btn {
+  background-color: #ffffff;
+  border: 1px solid #000000;
+  color: #000000;
+  border-radius: 8px; /* Buton köşeleri */
+  padding: 0.3rem 1rem;
+  height: auto;
+  font-family: inherit;
+  font-size: 0.9rem;
+}
+
+.q-action-btn:hover {
+  background-color: #f0f0f0;
+}
+
+/* Drag Handle (Dots) */
+.drag-handle {
+  background-color: #e0e0e0;
+  padding: 0.5rem;
+  border-radius: 4px;
+  border: 1px solid #aaa;
+  cursor: grab;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+}
+
+.drag-dots {
+  display: grid;
+  grid-template-columns: repeat(2, 4px);
+  gap: 4px;
+}
+
+.drag-dots span {
+  width: 4px;
+  height: 4px;
+  background-color: #777;
+  border-radius: 50%;
+  display: block;
+}
